@@ -11,7 +11,7 @@ A personal repository for learning C# and the .NET
 
 ## Requirements
 
-- .NET SDK 10
+- .NET SDK 11
 - Visual Studio 2026 or Visual Studio Code
 
 ## Running
